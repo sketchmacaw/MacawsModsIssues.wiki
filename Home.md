@@ -20,6 +20,8 @@ Updated Recipes from 24th September 2024
 
 [![Paths & Pavings](https://github.com/user-attachments/assets/ff25d34e-2811-449a-a354-5c9aed32f282)](https://github.com/sketchmacaw/MacawsModsIssues/wiki/Recipes-for-Macaw's-Paths-&-Pavings)
 
+[![Stairs](https://github.com/user-attachments/assets/910ef61f-07d4-4b05-b65e-a12c6dc126f2)](https://github.com/sketchmacaw/MacawsModsIssues/wiki/Recipes-for-Macaw's-Stairs)
+
 
 
 

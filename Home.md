@@ -22,6 +22,8 @@ Updated Recipes from 24th September 2024
 
 [![Stairs](https://github.com/user-attachments/assets/910ef61f-07d4-4b05-b65e-a12c6dc126f2)](https://github.com/sketchmacaw/MacawsModsIssues/wiki/Recipes-for-Macaw's-Stairs)
 
+[![Bridges](https://github.com/user-attachments/assets/1ae0e3e0-fc51-4c06-a7b4-5561882e40d1)](https://github.com/sketchmacaw/MacawsModsIssues/wiki/Recipes-for-Macaw's-Roads)
+
 
 
 
